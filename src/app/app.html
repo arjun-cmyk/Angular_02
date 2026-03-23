@@ -1,0 +1,24 @@
+<app-counter></app-counter>
+<br><br>
+<br>
+<ul>
+  <li *ngFor="let m of movies; let i = index">{{i + 1}}. {{m}}</li>
+</ul>
+<ul>
+  <li *ngFor="let m of movies; let i = first; let j = last;">
+    <strong *ngIf = "i">First : </strong>
+    <strong *ngIf = "j">Last : </strong>    
+    {{m}}
+</li>
+</ul>
+
+<ul>
+  <li *ngFor="let m of movies; let i = even; let j = odd;" [ngClass]="{evenItems: i, oddItems: j}">
+     <strong *ngIf = "i">Even : </strong>
+        <strong *ngIf = "j">Odd : </strong>
+    {{m}}
+</li>
+</ul>
+
+<input type="checkbox" [(ngModel)]="showme">
+<p *ngIf="showme" id="textValue">How are you doing today?</p>

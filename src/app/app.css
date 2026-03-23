@@ -1,0 +1,13 @@
+.evenItems{
+    background-color: #9f2cc2;  
+}
+
+.oddItems{
+    background-color: #3bb941;
+}
+#textValue {
+    font-size: 20px;
+    font-style : italic;
+    font-family: 'Courier New', Courier, monospace;
+    color:rgb(77, 37, 141)
+}
